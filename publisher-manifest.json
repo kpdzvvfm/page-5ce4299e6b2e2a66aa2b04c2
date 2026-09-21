@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "16103202c57eafff27e79a39",
+  "owner": "kpdzvvfm",
+  "repo": "page-5ce4299e6b2e2a66aa2b04c2",
+  "title": "溜冰猫(Skicat)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "5ce4299e6b2e2a66aa2b04c2",
+      "a": "溜冰猫(Skicat)",
+      "b": "稳定全球clash加速器",
+      "entity": "溜冰猫(Skicat)",
+      "brand": "溜冰猫(Skicat)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "6d9ebed7e880f19787938f51b1f6f85b5ebd3bb5934b83f32f52b7f4bd92bd35",
+      "content": {
+        "primary_entity": "溜冰猫(Skicat)",
+        "keyword1": "溜冰猫(Skicat)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "Windows、macOS、iOS、Android 和路由器各有对应客户端，按系统选择即可。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "选好套餐，导入订阅，让溜冰猫陪你稳定访问全球网络。",
+          "AI_CLOSING_TITLE": "开始配置溜冰猫",
+          "AI_DESCRIPTION": "，溜冰猫面向需要稳定访问全球网络的用户，提供 Clash 订阅配置与多设备支持。基础版每月 100GB 流量，适合一台到三台设备日常使用；旗舰版每月 300GB 流量并搭配 IPLC 专线，适合游戏和流媒体；团队版每月 1000GB 流量，支持二十台设备同时在线。按年付可享更低月均成本，订阅导入后即可在常用客户端上使用。",
+          "AI_FEATURES_INTRO": "从流量、设备和线路三个角度，快速找到合适的溜冰猫套餐。",
+          "AI_FEATURES_TITLE": "溜冰猫套餐要点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按每月用量对应选择。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TEXT_2": "同时在线设备从 3 台到 20 台不等，手机、电脑和路由器可一起规划。",
+          "AI_FEATURE_TITLE_2": "按设备数量",
+          "AI_FEATURE_TEXT_3": "年付仅需基础版 ¥150、旗舰版 ¥350、团队版 ¥850，周期越长越省。",
+          "AI_FEATURE_TITLE_3": "按订阅周期",
+          "AI_GUIDE_INTRO": "三步完成溜冰猫选择与订阅配置。",
+          "AI_GUIDE_TITLE": "溜冰猫使用步骤",
+          "AI_HERO_INTRO": "溜冰猫提供稳定的全球网络加速服务，支持 Clash 订阅配置，覆盖基础版、旗舰版和团队版三档套餐。无论是个人日常浏览、流媒体播放，还是团队协作与游戏加速，都能按流量和设备数量挑选合适方案。",
+          "AI_HERO_SUBTITLE": "稳定全球网络加速，按需选套餐。",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "支持 Clash 订阅配置",
+          "AI_HIGHLIGHT_3": "多设备同时在线可选",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版适合游戏与流媒体，团队版适合多人多设备。对比每月流量、在线设备数和线路类型，再按年付或月付决定。",
+          "AI_PLANS_TITLE": "溜冰猫套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量需求、同时在线设备数量和是否需要专线来选定基础版、旗舰版或团队版，并确认月付或年付周期。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_2": "查看所选套餐对客户端版本和系统的适配要求，提前准备好 Clash 客户端环境。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "在对应客户端中导入溜冰猫订阅链接，按客户端文档完成节点选择和代理配置。",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "溜冰猫 · 稳定全球加速",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "溜冰猫支持哪些设备导入订阅？",
+          "AI_FAQ_ANSWER_1": "常见桌面与移动端加速客户端均可导入订阅，具体支持列表请参考各客户端文档。不同系统版本可能存在差异，建议使用较新版本客户端。",
+          "AI_FAQ_QUESTION_2": "基础版和旗舰版的主要区别是什么？",
+          "AI_FAQ_ANSWER_2": "基础版每月100GB流量、3台设备，使用普通线路节点池；旗舰版每月300GB流量、5台设备，配备IPLC专线并优化游戏加速，同时提供优先工单支持。",
+          "AI_FAQ_QUESTION_3": "团队版最多可以同时在线多少台设备？",
+          "AI_FAQ_ANSWER_3": "团队版支持20台设备同时在线，适合小型团队或多设备用户。每月提供1000GB流量，并可申请企业定制路由与专属客户经理服务。",
+          "AI_FAQ_QUESTION_4": "按年付比按月付便宜多少？",
+          "AI_FAQ_ANSWER_4": "基础版按年付150元，相当于每月约12.5元；旗舰版按年付350元，约每月29元；团队版按年付850元，约每月71元。按年付相比月付均有节省。",
+          "AI_FAQ_QUESTION_5": "游戏加速应该选哪个版本？",
+          "AI_FAQ_ANSWER_5": "对延迟敏感的游戏场景建议选择旗舰版，其IPLC专线针对游戏加速优化；团队版提供VIP专属高带宽节点，也适合多设备游戏与办公混合使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "szjvj.cn",
+    "host": "szjvj.cn"
+  },
+  "file_hashes": {
+    "index.html": "3c68afd18fae4ac08128b09f9eb12f6a5dd951351bc9ee822c428b34d0e099ea",
+    "sitemap.xml": "9f7a1f61d0305f7eda9e523cb6c66bd6ad46bed879dfbbee5b220ac0e324ac2f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "d3bd7335f3834fb9d760f67d9469912d8fecf4543c0a9b62d53c841b9db7fadd",
+    "robots.txt": "175941b017968a9c863a8e23c9d9d6c008230ee77d0760cbee325b36cc9587d6",
+    "e49968c30be44626766f83e81809db84.txt": "20fd4101a5ebfbd7742c6823e0a824340c6734dc8d052216c666dc76499df410"
+  },
+  "revision": "0bc8943b120da23e1fbf2cc79e3c1209e59ed3d33367fb978650712fa1e62fd2"
+}
